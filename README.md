@@ -20,13 +20,13 @@ For better use, you'd probably want to add more robust aproaches. But sometimes 
 
 ```
 data/
-├── breathing_rate_estimation.json    # input data (timestamps, HR, RR intervals)
-└── breathing_rate_result.csv         # output results (time, breathing rate)
+├── breathing_rate_estimation.json 
+└── breathing_rate_result.csv      
 
 notebooks/
-└── breath-rate-from-hrv.ipynb       # research notebook with some plots and exploration
+└── breath-rate-from-hrv.ipynb     
 
-script.py                             # standalone script for production use
+script.py                          
 ```
 
 ## Environment
